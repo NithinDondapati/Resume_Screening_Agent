@@ -1,0 +1,6 @@
+{
+  "name": "Resume Screening Agent with JD Matching (RAG)",
+  "description": "AI-powered Resume and Job Description Matching using Retrieval-Augmented Generation (RAG) and Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
